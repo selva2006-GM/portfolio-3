@@ -87,7 +87,7 @@ export default function Contact() {
                 </a>
             </div>
 
-            <form
+            {/*<form
                 onSubmit={handleSubmit}
                 className="mx-auto mt-12 flex max-w-2xl flex-col gap-5"
             >
@@ -122,7 +122,7 @@ export default function Contact() {
                 >
                     {loading ? "Sending..." : "Send Message"}
                 </button>
-            </form>
+            </form>*/}
         </section>
     );
 }
