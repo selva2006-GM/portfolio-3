@@ -7,8 +7,8 @@
     "slug": "portfolio-3-selva2006-gm"
   },
   "snapshot": {
-    "mongoRevision": 1,
-    "exportedAt": "2026-12-11T19:25:38.507Z"
+    "mongoRevision": 2,
+    "exportedAt": "2026-12-11T19:42:29.618Z"
   },
   "architecture": {
     "schemaVersion": 1,
@@ -21,6 +21,7 @@
           "y": 100
         },
         "data": {
+          "shape": "rounded",
           "label": "Frontend",
           "kind": "Module",
           "tint": "#8b5cf6",
@@ -28,17 +29,18 @@
         },
         "measured": {
           "width": 220,
-          "height": 124
+          "height": 128
         }
       },
       {
         "id": "api",
         "type": "projectBlock",
         "position": {
-          "x": 360,
-          "y": 100
+          "x": 376.03613411684256,
+          "y": 40.43964226481398
         },
         "data": {
+          "shape": "rounded",
           "label": "Backend API",
           "kind": "Module",
           "tint": "#06b6d4",
@@ -46,8 +48,10 @@
         },
         "measured": {
           "width": 220,
-          "height": 124
-        }
+          "height": 128
+        },
+        "selected": false,
+        "dragging": false
       },
       {
         "id": "database",
@@ -57,6 +61,7 @@
           "y": 100
         },
         "data": {
+          "shape": "rounded",
           "label": "Database",
           "kind": "Database",
           "tint": "#10b981",
@@ -64,8 +69,74 @@
         },
         "measured": {
           "width": 220,
-          "height": 124
+          "height": 128
         }
+      },
+      {
+        "id": "module-1796143631225",
+        "type": "projectBlock",
+        "position": {
+          "x": -57.2739431292151,
+          "y": 254.84467107938246
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "New module",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "backlog",
+          "parentModuleId": null
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "service-1796143640050",
+        "type": "projectBlock",
+        "position": {
+          "x": 514.9409618092593,
+          "y": 240.6705182015573
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "New service",
+          "kind": "Service",
+          "tint": "#06b6d4",
+          "status": "backlog",
+          "parentModuleId": null
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "service-1796143643158",
+        "type": "projectBlock",
+        "position": {
+          "x": 297.26647118551443,
+          "y": 313.56616157323
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "New service",
+          "kind": "Service",
+          "tint": "#06b6d4",
+          "status": "backlog",
+          "parentModuleId": null
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        },
+        "selected": false,
+        "dragging": false
       }
     ],
     "edges": [
