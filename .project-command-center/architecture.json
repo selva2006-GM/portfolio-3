@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "source": "Project Command Center",
+  "project": {
+    "id": "cmxjdk5ge0000j0783phrmrjz",
+    "name": "portfolio-3",
+    "slug": "portfolio-3-selva2006-gm"
+  },
+  "snapshot": {
+    "mongoRevision": 1,
+    "exportedAt": "2026-12-11T19:24:57.695Z"
+  },
+  "architecture": {
+    "schemaVersion": 1,
+    "nodes": [
+      {
+        "id": "frontend",
+        "type": "projectBlock",
+        "position": {
+          "x": 80,
+          "y": 100
+        },
+        "data": {
+          "label": "Frontend",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "api",
+        "type": "projectBlock",
+        "position": {
+          "x": 360,
+          "y": 100
+        },
+        "data": {
+          "label": "Backend API",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "backlog"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "database",
+        "type": "projectBlock",
+        "position": {
+          "x": 640,
+          "y": 100
+        },
+        "data": {
+          "label": "Database",
+          "kind": "Database",
+          "tint": "#10b981",
+          "status": "backlog"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "source": "frontend",
+        "target": "api",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-data-flow wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal"
+        },
+        "label": "API calls",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2,
+          "animationDuration": "1.25s",
+          "strokeDasharray": "8 5"
+        }
+      },
+      {
+        "id": "e2",
+        "source": "api",
+        "target": "database",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-dependency wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "dependency",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal"
+        },
+        "label": "queries",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2,
+          "animationDuration": "1.25s"
+        }
+      }
+    ]
+  }
+}
