@@ -2,176 +2,1297 @@
   "schemaVersion": 1,
   "source": "Project Command Center",
   "project": {
-    "id": "cmxjdk5ge0000j0783phrmrjz",
+    "id": "cmxjerxb2000pj078qdh31ecw",
     "name": "portfolio-3",
     "slug": "portfolio-3-selva2006-gm"
   },
   "snapshot": {
-    "mongoRevision": 2,
-    "exportedAt": "2026-12-11T19:42:29.618Z"
+    "mongoRevision": 10,
+    "exportedAt": "2026-12-11T20:32:17.789Z"
   },
   "architecture": {
     "schemaVersion": 1,
     "nodes": [
       {
-        "id": "frontend",
+        "id": "visitor",
         "type": "projectBlock",
         "position": {
-          "x": 80,
-          "y": 100
+          "x": 0,
+          "y": 0
         },
         "data": {
           "shape": "rounded",
-          "label": "Frontend",
+          "label": "Visitor / Browser",
           "kind": "Module",
-          "tint": "#8b5cf6",
-          "status": "in-progress"
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "A visitor opens the deployed portfolio website.",
+          "technology": "Web browser",
+          "layer": "Entry"
         },
         "measured": {
           "width": 220,
-          "height": 128
+          "height": 124
         }
       },
       {
-        "id": "api",
+        "id": "vercel_edge",
         "type": "projectBlock",
         "position": {
-          "x": 376.03613411684256,
-          "y": 40.43964226481398
+          "x": 280,
+          "y": 0
         },
         "data": {
           "shape": "rounded",
-          "label": "Backend API",
+          "label": "Vercel Edge Delivery",
           "kind": "Module",
-          "tint": "#06b6d4",
-          "status": "backlog"
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Serves the deployed static frontend and routes /api/email to a serverless function.",
+          "technology": "Vercel",
+          "layer": "Hosting"
         },
         "measured": {
           "width": 220,
-          "height": 128
-        },
-        "selected": false,
-        "dragging": false
+          "height": 124
+        }
       },
       {
-        "id": "database",
+        "id": "index_html",
         "type": "projectBlock",
         "position": {
-          "x": 640,
-          "y": 100
+          "x": 560,
+          "y": 0
         },
         "data": {
           "shape": "rounded",
-          "label": "Database",
+          "label": "index.html",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "HTML document containing the React mount element and Vite entry script.",
+          "technology": "HTML5",
+          "layer": "Frontend"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "react_root",
+        "type": "projectBlock",
+        "position": {
+          "x": 840,
+          "y": 0
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "main.jsx · React StrictMode",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Imports global CSS, creates the React root, and renders App inside StrictMode.",
+          "technology": "React 19 · React DOM",
+          "layer": "Frontend"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "app_shell",
+        "type": "projectBlock",
+        "position": {
+          "x": 1120,
+          "y": 0
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "App.jsx · Page State",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Owns the current page state and passes navigation state into Nav and Home.",
+          "technology": "React useState",
+          "layer": "Frontend"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "navigation",
+        "type": "projectBlock",
+        "position": {
+          "x": 1400,
+          "y": 0
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Nav.jsx · Section Navigation",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Fixed pill navigation changes the active page/section through setPage.",
+          "technology": "React state · Tailwind CSS",
+          "layer": "Frontend"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "home_composer",
+        "type": "projectBlock",
+        "position": {
+          "x": 1400,
+          "y": 180
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Home.jsx · Page Composer",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Composes Profile, About, Skills, Projects preview and Contact; full Projects view is selected by page state.",
+          "technology": "React components",
+          "layer": "Frontend"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "profile",
+        "type": "projectBlock",
+        "position": {
+          "x": 1680,
+          "y": 0
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Profile.jsx · Hero Section",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Displays the introduction, profile photo, project CTA and resume link.",
+          "technology": "React · imported image · PDF asset",
+          "layer": "UI"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "about",
+        "type": "projectBlock",
+        "position": {
+          "x": 1680,
+          "y": 180
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "About.jsx · Biography",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Renders static biography paragraphs.",
+          "technology": "React JSX",
+          "layer": "UI"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "skills",
+        "type": "projectBlock",
+        "position": {
+          "x": 1680,
+          "y": 360
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Skills.jsx · Skill Groups",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Shows programming, frontend, backend, database, DevOps and tooling skills.",
+          "technology": "React JSX · Tailwind CSS",
+          "layer": "UI"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "projects_component",
+        "type": "projectBlock",
+        "position": {
+          "x": 1680,
+          "y": 540
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Projects.jsx · Repository Gallery",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Renders a three-item preview on Home or the complete searchable repository listing.",
+          "technology": "React · useEffect · useMemo · useState",
+          "layer": "UI"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "contact_component",
+        "type": "projectBlock",
+        "position": {
+          "x": 1680,
+          "y": 720
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Contact.jsx · Contact Section",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Renders Email, GitHub and LinkedIn links. Contact form handler logic exists but its form markup is currently not rendered.",
+          "technology": "React · React Icons",
+          "layer": "UI"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "education_component",
+        "type": "projectBlock",
+        "position": {
+          "x": 1680,
+          "y": 900
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Education.jsx · Disabled Section",
+          "kind": "Module",
+          "tint": "#94a3b8",
+          "status": "backlog",
+          "implementationState": "partial",
+          "description": "Education component exists in source but its rendering is commented out in Home.jsx.",
+          "technology": "React JSX",
+          "layer": "UI"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "tailwind_styles",
+        "type": "projectBlock",
+        "position": {
+          "x": 840,
+          "y": 900
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Tailwind / Global Styles",
+          "kind": "Module",
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Global CSS imports Tailwind CSS; component styling uses utility classes and a small .btn component.",
+          "technology": "Tailwind CSS v4 · CSS",
+          "layer": "Presentation"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "react_icons",
+        "type": "projectBlock",
+        "position": {
+          "x": 560,
+          "y": 900
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Icon Component Library",
+          "kind": "Module",
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Contact section uses react-icons for Email, GitHub, LinkedIn and attachment icons.",
+          "technology": "react-icons",
+          "layer": "Presentation"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "profile_image",
+        "type": "projectBlock",
+        "position": {
+          "x": 1120,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Profile Image Asset",
           "kind": "Database",
           "tint": "#10b981",
-          "status": "backlog"
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Static profile image imported from src/assets/personal.jpeg.",
+          "technology": "JPEG asset",
+          "layer": "Static Assets"
         },
         "measured": {
           "width": 220,
-          "height": 128
+          "height": 124
         }
       },
       {
-        "id": "module-1796143631225",
+        "id": "resume_pdf",
         "type": "projectBlock",
         "position": {
-          "x": -57.2739431292151,
-          "y": 254.84467107938246
+          "x": 1400,
+          "y": 1080
         },
         "data": {
           "shape": "rounded",
-          "label": "New module",
+          "label": "Resume PDF Asset",
+          "kind": "Database",
+          "tint": "#10b981",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Static resume served from the public directory.",
+          "technology": "PDF asset",
+          "layer": "Static Assets"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "education_record",
+        "type": "projectBlock",
+        "position": {
+          "x": 1960,
+          "y": 900
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Static Education Content",
+          "kind": "Database",
+          "tint": "#10b981",
+          "status": "backlog",
+          "implementationState": "partial",
+          "description": "Education text is hard-coded in Education.jsx; component is currently not mounted.",
+          "technology": "JSX source",
+          "layer": "Static Content"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "project_state",
+        "type": "projectBlock",
+        "position": {
+          "x": 1960,
+          "y": 540
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Projects State Store",
           "kind": "Module",
           "tint": "#8b5cf6",
-          "status": "backlog",
-          "parentModuleId": null
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Stores repository array, loading/error state, search query, language filter and sort selection.",
+          "technology": "React useState",
+          "layer": "Client State"
         },
         "measured": {
           "width": 220,
           "height": 124
-        },
-        "selected": false,
-        "dragging": false
+        }
       },
       {
-        "id": "service-1796143640050",
+        "id": "repo_effect",
         "type": "projectBlock",
         "position": {
-          "x": 514.9409618092593,
-          "y": 240.6705182015573
+          "x": 2240,
+          "y": 540
         },
         "data": {
           "shape": "rounded",
-          "label": "New service",
-          "kind": "Service",
-          "tint": "#06b6d4",
-          "status": "backlog",
-          "parentModuleId": null
+          "label": "Repository Fetch Effect",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Fetches owner repositories from GitHub on mount; creates an AbortController but the current fetch call does not pass its signal.",
+          "technology": "fetch · useEffect",
+          "layer": "Integration"
         },
         "measured": {
           "width": 220,
           "height": 124
-        },
-        "selected": false,
-        "dragging": false
+        }
       },
       {
-        "id": "service-1796143643158",
+        "id": "vite_github_env",
         "type": "projectBlock",
         "position": {
-          "x": 297.26647118551443,
-          "y": 313.56616157323
+          "x": 2240,
+          "y": 720
         },
         "data": {
           "shape": "rounded",
-          "label": "New service",
-          "kind": "Service",
+          "label": "GITHUBACCESS · Vite Build Variable",
+          "kind": "Module",
+          "tint": "#ef4444",
+          "status": "in-progress",
+          "implementationState": "needs-attention",
+          "description": "Vite define injects GITHUBACCESS into the browser bundle. A personal access token must not be shipped to client-side code.",
+          "technology": "Vite define · import.meta.env",
+          "layer": "Security"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "github_rest",
+        "type": "projectBlock",
+        "position": {
+          "x": 2520,
+          "y": 540
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "GitHub REST API · User Repositories",
+          "kind": "Module",
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "GET /user/repos?per_page=100&affiliation=owner&sort=updated, using Bearer authorization and GitHub API version headers.",
+          "technology": "GitHub REST API",
+          "layer": "External API"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "repo_mapper",
+        "type": "projectBlock",
+        "position": {
+          "x": 2800,
+          "y": 540
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Repository Response Mapper",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Maps id, name, description, html_url, language, stars, private and updated_at into portfolio project cards.",
+          "technology": "JavaScript mapping",
+          "layer": "Data Transformation"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "search_filters",
+        "type": "projectBlock",
+        "position": {
+          "x": 3080,
+          "y": 540
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Search · Language · Sort",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Client-side search matches repository name/description; language filter and updated/name sorting are applied with useMemo.",
+          "technology": "React useMemo",
+          "layer": "Client Logic"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "preview_limit",
+        "type": "projectBlock",
+        "position": {
+          "x": 3360,
+          "y": 540
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Featured Preview / Full Listing",
+          "kind": "Module",
           "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Home preview slices the filtered list to three repositories; Projects page shows the complete filtered set.",
+          "technology": "Array filtering and slice",
+          "layer": "UI Logic"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "project_ui_states",
+        "type": "projectBlock",
+        "position": {
+          "x": 3640,
+          "y": 540
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Projects Loading / Error / Empty States",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Displays loading, GitHub API error, empty results and project cards with repository links.",
+          "technology": "React conditional rendering",
+          "layer": "UI"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "github_token_boundary",
+        "type": "projectBlock",
+        "position": {
+          "x": 2520,
+          "y": 900
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Client-Visible GitHub Token Boundary",
+          "kind": "Module",
+          "tint": "#ef4444",
+          "status": "in-progress",
+          "implementationState": "needs-attention",
+          "description": "Current design exposes the configured GitHub token to browser JavaScript. Move authenticated GitHub requests behind a server-side API route and rotate any exposed token.",
+          "technology": "Security boundary",
+          "layer": "Security"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "github_proxy_future",
+        "type": "projectBlock",
+        "position": {
+          "x": 2800,
+          "y": 900
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Planned Server-Side GitHub Proxy",
+          "kind": "Module",
+          "tint": "#f59e0b",
           "status": "backlog",
-          "parentModuleId": null
+          "implementationState": "planned",
+          "description": "Recommended: server route calls GitHub using a server-only credential; browser receives only safe repository metadata.",
+          "technology": "Vercel Function / API route",
+          "layer": "Future Hardening"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "github_token_secret_future",
+        "type": "projectBlock",
+        "position": {
+          "x": 3080,
+          "y": 900
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Planned Server-Only Token Secret",
+          "kind": "Database",
+          "tint": "#f59e0b",
+          "status": "backlog",
+          "implementationState": "planned",
+          "description": "Store GitHub credential as a server-only deployment secret; never inject it into the Vite client bundle.",
+          "technology": "Vercel Environment Variables",
+          "layer": "Future Hardening"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "contact_data",
+        "type": "projectBlock",
+        "position": {
+          "x": 1960,
+          "y": 720
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "data.json · Contact Configuration",
+          "kind": "Database",
+          "tint": "#10b981",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Contact component imports contact title/subtitle plus email, GitHub and LinkedIn URLs from src/data.json.",
+          "technology": "JSON static asset",
+          "layer": "Static Data"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "social_links",
+        "type": "projectBlock",
+        "position": {
+          "x": 2240,
+          "y": 720
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "External Contact Links",
+          "kind": "Module",
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Opens email compose, GitHub profile and LinkedIn profile in external destinations.",
+          "technology": "HTTPS links · mail compose URL",
+          "layer": "External Services"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "contact_handler",
+        "type": "projectBlock",
+        "position": {
+          "x": 1960,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Contact Submit Handler (Not Mounted)",
+          "kind": "Module",
+          "tint": "#f59e0b",
+          "status": "backlog",
+          "implementationState": "partial",
+          "description": "Contact.jsx contains loading/status state and a submit handler, but the visible contact form markup is currently absent/commented.",
+          "technology": "React useState · FormData",
+          "layer": "Dormant Code Path"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "client_validation",
+        "type": "projectBlock",
+        "position": {
+          "x": 2240,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Client Input / File Checks",
+          "kind": "Module",
+          "tint": "#f59e0b",
+          "status": "backlog",
+          "implementationState": "partial",
+          "description": "Handler checks required name/email/message fields and caps attachments at 5 MB before preparing the request.",
+          "technology": "JavaScript validation",
+          "layer": "Dormant Code Path"
         },
         "measured": {
           "width": 220,
           "height": 124
         },
-        "selected": false,
-        "dragging": false
+        "selected": true
+      },
+      {
+        "id": "base64_attachment",
+        "type": "projectBlock",
+        "position": {
+          "x": 2520,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Attachment Base64 Encoder",
+          "kind": "Module",
+          "tint": "#f59e0b",
+          "status": "backlog",
+          "implementationState": "partial",
+          "description": "Dormant handler converts an attachment ArrayBuffer to Base64 and includes filename/content in the JSON payload.",
+          "technology": "File API · Uint8Array · btoa",
+          "layer": "Dormant Code Path"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "email_post",
+        "type": "projectBlock",
+        "position": {
+          "x": 2800,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "POST /api/email",
+          "kind": "Module",
+          "tint": "#06b6d4",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Contact handler targets the relative /api/email endpoint with JSON containing name, email, message and optional attachment.",
+          "technology": "HTTP POST · JSON",
+          "layer": "API Contract"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "email_function",
+        "type": "projectBlock",
+        "position": {
+          "x": 3080,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Vercel Serverless Function · api/email.js",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Serverless handler accepts POST only and returns JSON status codes; this is not an always-running Express server.",
+          "technology": "Vercel Function · Node.js",
+          "layer": "Backend"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "email_validation",
+        "type": "projectBlock",
+        "position": {
+          "x": 3360,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Server-Side Request Validation",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Checks method, required fields, email format, maximum name length and maximum message length.",
+          "technology": "JavaScript validation",
+          "layer": "Backend"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "html_escape",
+        "type": "projectBlock",
+        "position": {
+          "x": 3640,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "HTML Escaping / Email Template",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Escapes HTML-sensitive characters in user-supplied name, email and message before creating the email body.",
+          "technology": "escapeHTML · HTML template",
+          "layer": "Backend Security"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "resend_sdk",
+        "type": "projectBlock",
+        "position": {
+          "x": 3920,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Resend SDK Client",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Uses RESEND_API_KEY from the server environment and sends the composed email.",
+          "technology": "resend npm package",
+          "layer": "Email Integration"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "resend_api",
+        "type": "projectBlock",
+        "position": {
+          "x": 4200,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Resend Email API",
+          "kind": "Module",
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "External email delivery provider; returns message data or an error.",
+          "technology": "Resend API",
+          "layer": "External Service"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "inbox",
+        "type": "projectBlock",
+        "position": {
+          "x": 4480,
+          "y": 1080
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Portfolio Owner Inbox",
+          "kind": "Module",
+          "tint": "#10b981",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Receives messages addressed by the serverless email handler.",
+          "technology": "Email destination",
+          "layer": "External Destination"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "resend_secret",
+        "type": "projectBlock",
+        "position": {
+          "x": 3360,
+          "y": 1260
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "RESEND_API_KEY · Server Secret",
+          "kind": "Database",
+          "tint": "#10b981",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Server environment variable read by api/email.js; keep it server-side.",
+          "technology": "Vercel Environment Variable",
+          "layer": "Secrets"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "github_repo",
+        "type": "projectBlock",
+        "position": {
+          "x": 0,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "GitHub Repository · portfolio-3",
+          "kind": "Module",
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Source repository for the React/Vite portfolio and api/email.js function.",
+          "technology": "Git · GitHub",
+          "layer": "Source Control"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "vercel_build",
+        "type": "projectBlock",
+        "position": {
+          "x": 280,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Vercel Build & Deployment",
+          "kind": "Module",
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Build/deploy pipeline publishes the frontend and serverless API function.",
+          "technology": "Vercel",
+          "layer": "CI/CD"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "vite_build",
+        "type": "projectBlock",
+        "position": {
+          "x": 560,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Vite Build Pipeline",
+          "kind": "Module",
+          "tint": "#8b5cf6",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Uses Vite, React plugin and Tailwind plugin; npm run build produces the dist bundle.",
+          "technology": "Vite 8 · React plugin · Tailwind plugin",
+          "layer": "Build"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "static_bundle",
+        "type": "projectBlock",
+        "position": {
+          "x": 840,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "dist · Static Frontend Bundle",
+          "kind": "Database",
+          "tint": "#10b981",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Generated HTML, JavaScript, CSS and copied public assets for static hosting.",
+          "technology": "HTML · JS · CSS",
+          "layer": "Build Artifact"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "api_deploy",
+        "type": "projectBlock",
+        "position": {
+          "x": 1120,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "api/email.js · Deployed Function",
+          "kind": "Database",
+          "tint": "#10b981",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "Vercel deploys the API function separately from the Vite static bundle.",
+          "technology": "Vercel Functions",
+          "layer": "Deployment"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "vite_env_injection",
+        "type": "projectBlock",
+        "position": {
+          "x": 1400,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Build-Time GITHUBACCESS Injection",
+          "kind": "Module",
+          "tint": "#ef4444",
+          "status": "in-progress",
+          "implementationState": "needs-attention",
+          "description": "vite.config.js reads GITHUBACCESS and defines it as a client import.meta.env constant; this makes the token retrievable from built assets.",
+          "technology": "loadEnv · define",
+          "layer": "Security"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "no_database",
+        "type": "projectBlock",
+        "position": {
+          "x": 1680,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "No Runtime Database",
+          "kind": "Database",
+          "tint": "#64748b",
+          "status": "in-progress",
+          "implementationState": "implemented",
+          "description": "The reviewed portfolio code has no database integration; biography, skills and contact links are local source/JSON content, while repository data is fetched from GitHub.",
+          "technology": "Static content + GitHub API",
+          "layer": "Data Architecture"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "education_future",
+        "type": "projectBlock",
+        "position": {
+          "x": 1960,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Optional Education Section Re-enable",
+          "kind": "Module",
+          "tint": "#f59e0b",
+          "status": "backlog",
+          "implementationState": "planned",
+          "description": "Re-enable the existing Education component in Home.jsx if the section should be visible.",
+          "technology": "React component wiring",
+          "layer": "Enhancement"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
+      },
+      {
+        "id": "tests_future",
+        "type": "projectBlock",
+        "position": {
+          "x": 2240,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Planned Automated Tests",
+          "kind": "Module",
+          "tint": "#f59e0b",
+          "status": "backlog",
+          "implementationState": "planned",
+          "description": "Add unit/integration tests for repository mapping, search/filter behavior and the email API validation path.",
+          "technology": "Vitest / Testing Library (proposed)",
+          "layer": "Quality"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "rate_limit_future",
+        "type": "projectBlock",
+        "position": {
+          "x": 2520,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Planned API Rate Limiting",
+          "kind": "Module",
+          "tint": "#f59e0b",
+          "status": "backlog",
+          "implementationState": "planned",
+          "description": "Add rate limiting and abuse protection to the public email endpoint.",
+          "technology": "Serverless middleware (proposed)",
+          "layer": "Security"
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        }
+      },
+      {
+        "id": "monitoring_future",
+        "type": "projectBlock",
+        "position": {
+          "x": 2800,
+          "y": 1440
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "Planned Error / Delivery Monitoring",
+          "kind": "Module",
+          "tint": "#f59e0b",
+          "status": "backlog",
+          "implementationState": "planned",
+          "description": "Add structured logs and alerting for GitHub API failures, email send failures and deployment errors.",
+          "technology": "Observability (proposed)",
+          "layer": "Operations"
+        },
+        "measured": {
+          "width": 220,
+          "height": 143
+        }
       }
     ],
     "edges": [
       {
         "id": "e1",
-        "source": "frontend",
-        "target": "api",
+        "source": "visitor",
+        "target": "vercel_edge",
         "type": "smoothstep",
         "animated": true,
-        "className": "wire-data-flow wire-forward wire-speed-normal wire-animated",
+        "className": "wire-navigation wire-forward wire-speed-normal wire-animated",
         "data": {
           "parentModuleId": null,
-          "connectionKind": "data-flow",
+          "connectionKind": "navigation",
           "animated": true,
           "direction": "forward",
-          "speed": "normal"
+          "speed": "normal",
+          "implementationState": "implemented"
         },
-        "label": "API calls",
+        "label": "Open portfolio URL",
         "markerEnd": {
           "type": "arrowclosed",
-          "color": "#06b6d4",
+          "color": "#64748b",
           "width": 18,
           "height": 18
         },
         "style": {
-          "stroke": "#06b6d4",
-          "strokeWidth": 2,
-          "animationDuration": "1.25s",
-          "strokeDasharray": "8 5"
+          "stroke": "#64748b",
+          "strokeWidth": 2
         }
       },
       {
         "id": "e2",
-        "source": "api",
-        "target": "database",
+        "source": "vercel_edge",
+        "target": "index_html",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-delivery wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "delivery",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Serve HTML document",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e3",
+        "source": "index_html",
+        "target": "react_root",
         "type": "smoothstep",
         "animated": false,
         "className": "wire-dependency wire-forward wire-speed-normal",
@@ -180,9 +1301,37 @@
           "connectionKind": "dependency",
           "animated": false,
           "direction": "forward",
-          "speed": "normal"
+          "speed": "normal",
+          "implementationState": "implemented"
         },
-        "label": "queries",
+        "label": "Load React entry",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e4",
+        "source": "react_root",
+        "target": "app_shell",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-component wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "component",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Render App",
         "markerEnd": {
           "type": "arrowclosed",
           "color": "#8b5cf6",
@@ -191,8 +1340,1426 @@
         },
         "style": {
           "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e5",
+        "source": "app_shell",
+        "target": "navigation",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-state wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "state",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Pass page state / setPage",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e6",
+        "source": "app_shell",
+        "target": "home_composer",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-component wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "component",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Render current page",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e7",
+        "source": "home_composer",
+        "target": "profile",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-component wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "component",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Compose hero section",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e8",
+        "source": "home_composer",
+        "target": "about",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-component wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "component",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Compose biography section",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e9",
+        "source": "home_composer",
+        "target": "skills",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-component wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "component",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Compose skills section",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e10",
+        "source": "home_composer",
+        "target": "projects_component",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-component wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "component",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Compose featured projects preview",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e11",
+        "source": "home_composer",
+        "target": "contact_component",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-component wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "component",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Compose contact section",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e12",
+        "source": "home_composer",
+        "target": "education_component",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-disabled-component wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "disabled-component",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "partial"
+        },
+        "label": "Currently commented out",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#94a3b8",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#94a3b8",
           "strokeWidth": 2,
-          "animationDuration": "1.25s"
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e13",
+        "source": "tailwind_styles",
+        "target": "react_root",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-styling wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "styling",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Global styles imported by main.jsx",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e14",
+        "source": "react_icons",
+        "target": "contact_component",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-presentation wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "presentation",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Render contact icons",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e15",
+        "source": "profile_image",
+        "target": "profile",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-static-asset wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "static-asset",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Profile photo import",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#10b981",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#10b981",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e16",
+        "source": "resume_pdf",
+        "target": "profile",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-static-asset wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "static-asset",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Resume link",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#10b981",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#10b981",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e17",
+        "source": "education_record",
+        "target": "education_component",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-content wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "content",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Static education content",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#10b981",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#10b981",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e18",
+        "source": "projects_component",
+        "target": "project_state",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-state wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "state",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Read / update UI state",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e19",
+        "source": "projects_component",
+        "target": "repo_effect",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-dependency wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "dependency",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Run repository request on mount",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e20",
+        "source": "repo_effect",
+        "target": "github_rest",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-external-api wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "external-api",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "GET owner repositories",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e21",
+        "source": "vite_github_env",
+        "target": "repo_effect",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-authentication wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "authentication",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "needs-attention"
+        },
+        "label": "Bearer token used in client request",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#ef4444",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e22",
+        "source": "vite_env_injection",
+        "target": "vite_github_env",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-build-config wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "build-config",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "needs-attention"
+        },
+        "label": "Define client environment constant",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#ef4444",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e23",
+        "source": "github_rest",
+        "target": "repo_mapper",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-data-flow wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Repository JSON response",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e24",
+        "source": "repo_mapper",
+        "target": "project_state",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-data-flow wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Normalize repository fields",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e25",
+        "source": "project_state",
+        "target": "search_filters",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-state wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "state",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Search query / language / sort",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e26",
+        "source": "search_filters",
+        "target": "preview_limit",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-data-flow wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Filtered and sorted repositories",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e27",
+        "source": "preview_limit",
+        "target": "project_ui_states",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-data-flow wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Render three-item preview or full list",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e28",
+        "source": "project_ui_states",
+        "target": "projects_component",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-component wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "component",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Loading / error / empty / card UI",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e29",
+        "source": "github_token_boundary",
+        "target": "vite_github_env",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-security-risk wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "security-risk",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "needs-attention"
+        },
+        "label": "Token is exposed to browser bundle",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#ef4444",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e30",
+        "source": "github_proxy_future",
+        "target": "github_rest",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-external-api wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "external-api",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "planned"
+        },
+        "label": "Future server-side proxy owns GitHub calls",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e31",
+        "source": "github_token_secret_future",
+        "target": "github_proxy_future",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-authentication wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "authentication",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "planned"
+        },
+        "label": "Server-only token injection",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e32",
+        "source": "contact_component",
+        "target": "contact_data",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-data-flow wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Read contact title and links",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#10b981",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#10b981",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e33",
+        "source": "contact_data",
+        "target": "social_links",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-navigation wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "navigation",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Email / GitHub / LinkedIn destinations",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e34",
+        "source": "contact_handler",
+        "target": "client_validation",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-data-flow wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "partial"
+        },
+        "label": "Validate fields and file size",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e35",
+        "source": "client_validation",
+        "target": "base64_attachment",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-data-flow wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "partial"
+        },
+        "label": "Convert optional file to Base64",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e36",
+        "source": "base64_attachment",
+        "target": "email_post",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-data-flow wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "partial"
+        },
+        "label": "Build JSON POST payload",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e37",
+        "source": "email_post",
+        "target": "email_function",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-http-request wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "http-request",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "POST /api/email",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e38",
+        "source": "email_function",
+        "target": "email_validation",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-data-flow wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Check method / inputs / limits",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e39",
+        "source": "email_validation",
+        "target": "html_escape",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-security wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "security",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Sanitize user-supplied values",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e40",
+        "source": "html_escape",
+        "target": "resend_sdk",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-dependency wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "dependency",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Build email and send via SDK",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e41",
+        "source": "resend_secret",
+        "target": "resend_sdk",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-authentication wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "authentication",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Server-side API credential",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#10b981",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#10b981",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e42",
+        "source": "resend_sdk",
+        "target": "resend_api",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-external-api wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "external-api",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Send email request",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e43",
+        "source": "resend_api",
+        "target": "inbox",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-delivery wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "delivery",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Deliver portfolio message",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#10b981",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#10b981",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e44",
+        "source": "github_repo",
+        "target": "vercel_build",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-deployment wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "deployment",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Repository source trigger",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e45",
+        "source": "vercel_build",
+        "target": "vite_build",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-build wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "build",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Run npm build",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#8b5cf6",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#8b5cf6",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e46",
+        "source": "vite_build",
+        "target": "static_bundle",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-artifact wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "artifact",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Generate dist assets",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#10b981",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#10b981",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e47",
+        "source": "static_bundle",
+        "target": "vercel_edge",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-delivery wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "delivery",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Publish static frontend",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#10b981",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#10b981",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e48",
+        "source": "github_repo",
+        "target": "api_deploy",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-deployment wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "deployment",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Deploy api/email.js function",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e49",
+        "source": "api_deploy",
+        "target": "email_function",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-delivery wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "delivery",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "Route /api/email to serverless handler",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#10b981",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#10b981",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e50",
+        "source": "vite_build",
+        "target": "vite_env_injection",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-build-config wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "build-config",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "needs-attention"
+        },
+        "label": "Resolve build-time env values",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#ef4444",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#ef4444",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e51",
+        "source": "no_database",
+        "target": "project_state",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-data-flow wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "implemented"
+        },
+        "label": "No persisted server-side portfolio DB; repo list exists in client state",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#64748b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#64748b",
+          "strokeWidth": 2
+        }
+      },
+      {
+        "id": "e52",
+        "source": "education_future",
+        "target": "education_component",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-planned-enhancement wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "planned-enhancement",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "planned"
+        },
+        "label": "Future section activation",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e53",
+        "source": "tests_future",
+        "target": "github_repo",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-planned-quality wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "planned-quality",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "planned"
+        },
+        "label": "Future CI checks for source changes",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e54",
+        "source": "rate_limit_future",
+        "target": "email_function",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-planned-security wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "planned-security",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "planned"
+        },
+        "label": "Future email endpoint abuse protection",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e55",
+        "source": "monitoring_future",
+        "target": "email_function",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-planned-observability wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "planned-observability",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "planned"
+        },
+        "label": "Observe API execution and failures",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
+        }
+      },
+      {
+        "id": "e56",
+        "source": "monitoring_future",
+        "target": "github_rest",
+        "type": "smoothstep",
+        "animated": false,
+        "className": "wire-planned-observability wire-forward wire-speed-normal",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "planned-observability",
+          "animated": false,
+          "direction": "forward",
+          "speed": "normal",
+          "implementationState": "planned"
+        },
+        "label": "Observe GitHub API failures / limits",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 5"
         }
       }
     ]
