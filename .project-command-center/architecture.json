@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "source": "Project Command Center",
+  "project": {
+    "id": "cmxjerxb2000pj078qdh31ecw",
+    "name": "portfolio-3",
+    "slug": "portfolio-3-selva2006-gm"
+  },
+  "snapshot": {
+    "mongoRevision": 243,
+    "exportedAt": "2026-12-13T17:32:37.390Z"
+  },
+  "architecture": {
+    "schemaVersion": 1,
+    "nodes": [
+      {
+        "id": "service-1797181857228",
+        "type": "projectBlock",
+        "position": {
+          "x": -41.67757917911759,
+          "y": -120.03721322368585
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "github action",
+          "kind": "Service",
+          "tint": "#3b82f6",
+          "status": "backlog",
+          "parentModuleId": null
+        },
+        "measured": {
+          "width": 220,
+          "height": 124
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "database-1797181953616",
+        "type": "projectBlock",
+        "position": {
+          "x": -471.95143402807173,
+          "y": -105.31707406846837
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "mongodb",
+          "kind": "Database",
+          "tint": "#8b5cf6",
+          "status": "backlog",
+          "parentModuleId": null,
+          "note": "data for the portfolio"
+        },
+        "measured": {
+          "width": 220,
+          "height": 116
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "module-1797182104513",
+        "type": "projectBlock",
+        "position": {
+          "x": -299.62966660824816,
+          "y": 219.26849701126378
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "portfolio page",
+          "kind": "Module",
+          "tint": "#10b981",
+          "status": "backlog",
+          "parentModuleId": null,
+          "note": "page displaying all data"
+        },
+        "measured": {
+          "width": 220,
+          "height": 116
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "external-api-1797182326788",
+        "type": "projectBlock",
+        "position": {
+          "x": 484.16558020051207,
+          "y": -125.77432586439798
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "coding platform /certificates",
+          "kind": "External API",
+          "tint": "#8b5cf6",
+          "status": "backlog",
+          "parentModuleId": null,
+          "note": "leetcode-codforces-etc"
+        },
+        "measured": {
+          "width": 220,
+          "height": 129
+        },
+        "selected": true,
+        "dragging": true
+      },
+      {
+        "id": "module-1797182474902",
+        "type": "projectBlock",
+        "position": {
+          "x": 189.33248717217256,
+          "y": 162.95468646023656
+        },
+        "data": {
+          "shape": "rounded",
+          "label": "manual triger",
+          "kind": "Module",
+          "tint": "#f43f5e",
+          "status": "backlog",
+          "parentModuleId": null,
+          "note": "incase want manual triger"
+        },
+        "measured": {
+          "width": 220,
+          "height": 116
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-1797181971394",
+        "source": "database-1797181953616",
+        "target": "service-1797181857228",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-data-flow wire-reverse wire-speed-fast wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": true,
+          "direction": "reverse",
+          "speed": "fast"
+        },
+        "label": "making  changes",
+        "markerStart": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2,
+          "animationDuration": "0.65s",
+          "strokeDasharray": "8 5"
+        },
+        "sourceHandle": "source-right",
+        "targetHandle": "target-left",
+        "selected": false
+      },
+      {
+        "id": "edge-1797182126592",
+        "source": "database-1797181953616",
+        "target": "module-1797182104513",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-data-flow wire-forward wire-speed-normal wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": true,
+          "direction": "forward",
+          "speed": "normal"
+        },
+        "label": "",
+        "markerEnd": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2,
+          "animationDuration": "1.25s",
+          "strokeDasharray": "8 5"
+        },
+        "sourceHandle": "source-right",
+        "targetHandle": "target-left",
+        "selected": false
+      },
+      {
+        "id": "edge-1797182467251",
+        "source": "service-1797181857228",
+        "target": "external-api-1797182326788",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-event wire-reverse wire-speed-fast wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "event",
+          "animated": true,
+          "direction": "reverse",
+          "speed": "fast"
+        },
+        "label": "Event / message",
+        "markerStart": {
+          "type": "arrowclosed",
+          "color": "#f59e0b",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#f59e0b",
+          "strokeWidth": 2.2,
+          "animationDuration": "0.65s",
+          "strokeDasharray": "2 5"
+        },
+        "sourceHandle": "source-right",
+        "targetHandle": "target-left"
+      },
+      {
+        "id": "edge-1797183075469",
+        "source": "service-1797181857228",
+        "target": "module-1797182474902",
+        "type": "smoothstep",
+        "animated": true,
+        "className": "wire-data-flow wire-reverse wire-speed-fast wire-animated",
+        "data": {
+          "parentModuleId": null,
+          "connectionKind": "data-flow",
+          "animated": true,
+          "direction": "reverse",
+          "speed": "fast"
+        },
+        "label": "triger",
+        "markerStart": {
+          "type": "arrowclosed",
+          "color": "#06b6d4",
+          "width": 18,
+          "height": 18
+        },
+        "style": {
+          "stroke": "#06b6d4",
+          "strokeWidth": 2,
+          "animationDuration": "0.65s",
+          "strokeDasharray": "8 5"
+        },
+        "sourceHandle": "source-bottom",
+        "targetHandle": "target-left",
+        "selected": false
+      }
+    ]
+  }
+}
